@@ -27,3 +27,9 @@ A Python tool that analyses password strength and explains specific weaknesses.
 
 ## Screenshot
 ![Password Analyser Demo](screenshot.png)
+
+## Future Improvements
+- Calculate password entropy score
+- Estimate crack time
+- Suggest stronger alternatives
+- Export analysis to file

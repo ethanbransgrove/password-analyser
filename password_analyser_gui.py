@@ -20,7 +20,7 @@ class passwordAnalyserGUI:
         clear_button = tk.Button(root, text="Clear", width=25, command=self.clear_button_clicked)
         clear_button.pack()
 
-        self.results_text = tk.Text(root, height=20, width=60)
+        self.results_text = tk.Text(root, height=30, width=60)
         self.results_text.pack(pady=10)
         self.results_text.tag_config("strong", foreground="green", font=("Arial", 10, "bold"))
         self.results_text.tag_config("moderate", foreground="orange", font=("Arial", 10, "bold"))

@@ -33,6 +33,3 @@ A Python tool that analyses password strength and explains specific weaknesses.
 - Estimate crack time
 - Suggest stronger alternatives
 - Export analysis to file
-
-## AI usage
-AI-assisted (Claude by Anthropic) guidance was used for concept explanations and debugging. All code was written and fully understood by me.
